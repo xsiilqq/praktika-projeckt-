@@ -93,9 +93,15 @@ ul {
   margin-top: 20px;
   margin-bottom: 20px;
 }
+.nav-list.hover,
+.nav-list.focus {
+  border: 1px solid;
+  border-color:#1b1a1a;
+  border-radius: 14px;
+}
 .nav-button {
   border-radius: 14px;
-  border: none;
+  border: 1px solid;
   width: 155px;
   height: 46px;
   font-weight: 400;
@@ -105,6 +111,14 @@ ul {
   color: #fff;
   background: #1b1a1a;
   margin-right: 20px;
+  transition: 0.25s;
+}
+.nav-button:hover,
+.nav-button:focus {
+  color: #1b1a1a;
+  background-color: #fff;
+  border: 1px solid;
+  border-color: #1b1a1a;
 }
 
 .hero {
